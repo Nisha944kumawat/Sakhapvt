@@ -153,7 +153,7 @@ ${formData.message}
                 name="name"
                 value={formData.name}
                 onChange={handleChange}
-                placeholder="Mahesh Agarwal"
+                placeholder="Enter your full name"
                 required
               />
             </div>
@@ -170,7 +170,7 @@ ${formData.message}
                   name="email"
                   value={formData.email}
                   onChange={handleChange}
-                  placeholder="shyamsakha@gmail.com"
+                  placeholder="Enter your email address"
                   required
                 />
               </div>
@@ -184,7 +184,7 @@ ${formData.message}
                   name="phone"
                   value={formData.phone}
                   onChange={handleChange}
-                  placeholder="+91 9314508970"
+                  placeholder="Enter your phone number"
                   required
                 />
               </div>
